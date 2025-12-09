@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meet the Team</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #fafafa;
+  color: #222;
+}
+
+.team-section {
+  max-width: 1100px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.team-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 500;
+}
+
+.team-header h1 span {
+  font-style: italic;
+  color: #444;
+}
+
+.team-header p {
+  margin: 10px 0 30px;
+  color: #666;
+  font-size: 1rem;
+}
+
+.team-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.team-filters button {
+  background: #f3f3f3;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.team-filters button.active,
+.team-filters button:hover {
+  background: #000;
+  color: #fff;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+  max-width: 250px;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-card img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.team-card p {
+  color: #777;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+
+.go-back-btn {
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.go-back-btn:hover {
+  background: linear-gradient(135deg, #2980b9, #6dd5fa);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.go-back-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+  </style>
+</head>
+<body>
+  <section class="team-section">
+    <div class="team-header">
+      <h1>Meet the team that makes the <span>magic</span> happen</h1>
+      <p>Meet our group who all helped to make this project.</p>
+      <div class="team-filters">                
+      </div>
+    </div>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="images/Oscar.jpg" alt="Oscar Enel">
+        <h3>Oscar Eneldas</h3>
+        <p>Website Developer</p>
+      </div>
+      <div class="team-card">
+        <img src="images/Dom.jpg" alt="Dom Porcala">
+        <h3>Dom Porcala</h3>
+        <p>Game developer</p>
+      </div>
+      <div class="team-card">
+        <img src="images/Keziah.jpg" alt="Sophie Chamberlain">
+        <h3>Keziah</h3>
+        <p>Image Sourcing Specialist</p>
+      </div>
+      <div class="team-card">
+        <img src="images/carl.jpg" alt="Lana Steiner">
+        <h3>Carl Sandigan</h3>
+        <p>Editor</p>
+      </div>
+      <div class="team-card">
+        <img src="images/Drew.jpg" alt="Drew">
+        <h3>Drew Ordonez</h3>
+        <p>Image Sourcing Specialist / Ideas</p>
+      </div>
+      <div class="team-card">
+        <img src="images/Ayen.jpg" alt="Sasha Kindred">
+        <h3>Ayen Cabigao</h3>
+        <p>Image Sourcing Specialist</p>
+      </div>
+      <div class="team-card">
+        <img src="images/Zel.jpg" alt="Jessica Dobrev">
+        <h3>Ahzel Miranda</h3>
+        <p>Ideas/Image Sourcing Specialist </p>
+      </div>
+
+      
+      
+    </div>
+
+    
+    <a href="proj.html">go back </a>
+  </section>
+</body>
+</html>
